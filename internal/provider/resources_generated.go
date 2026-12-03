@@ -128,6 +128,9 @@ var generatedResources = []func() resource.Resource{
 		return &actionApiResource{name: "admin_agents_reload_custom_action", path: "/admin/agents/reload-custom", pathTemplate: "", method: "POST", readPath: "/admin/agents", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/agents/reload-custom` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false}
 	},
 	func() resource.Resource {
+		return &actionApiResource{name: "admin_agents_tasks_orphans_close_action", path: "/admin/agents/tasks/orphans/close", pathTemplate: "", method: "POST", readPath: "/admin/agents/tasks", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/agents/tasks/orphans/close` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: false, bodyFields: []string{"confirm", "dry_run", "expect_count", "states"}}
+	},
+	func() resource.Resource {
 		return &actionApiResource{name: "admin_agents_code_trigger_action", path: "", pathTemplate: "/admin/agents/{code}/trigger", method: "POST", readPath: "/admin/agents", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/agents/{code}/trigger` (resource action Terraform).", hasJSONBody: true, bodyRequired: false, allowAdditionalBodyFields: true}
 	},
 	func() resource.Resource {
