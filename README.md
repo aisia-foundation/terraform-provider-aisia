@@ -22,7 +22,7 @@ AISIA est le **chef d'orchestre IA local-first** en **SaaS, BaaS et PaaS** : une
 **Fonction première** : orchestrer chaque requête IA en **local-first** (Ollama sur cluster)
 puis cloud si nécessaire — via `BanditRouter`, pas un simple reverse-proxy.
 
-**Différenciation** : orchestration local-first — pas un proxy LLM stateless.
+**Différenciation** : orchestration local-first — pas un proxy LLM stateless, et pas un proxy d'adresses IP. Le nombre de modèles du tableau est un catalogue daté, pas le nombre de modèles utilisables.
 
 | vs proxy LLM | AISIA |
 |--------------|-------|
