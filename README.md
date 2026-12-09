@@ -5,7 +5,7 @@
   Gate deploy: python3 scripts/release/deploy.py <ver> --mode docs
 -->
 
-> **Runtime mesuré le 8 décembre 2026** : `/health` **v6.14.49**. L'API registry.terraform.io annonce le provider et les sept modules publics en **6.14.49**, publiés le 3 décembre 2026. Le code privé du monolithe est **v6.14.50** et n'est pas cette publication. Le tableau ci-dessous est un catalogue daté, pas un nombre de modèles utilisables.
+> **Prod LIVE PARTIAL** : **v6.14.49** (2026-12-06) · **code cible v6.14.50** 🟡 (worktree candidat non tagué ; images/rolling non faits — LIVE reste v6.14.49) — chiffres : `project_facts.json` · régénéré par `09_publications.py`.
 
 # Terraform Provider AISIA
 
@@ -27,10 +27,10 @@ puis cloud si nécessaire — via `BanditRouter`, pas un simple reverse-proxy.
 | vs proxy LLM | AISIA |
 |--------------|-------|
 | 1 provider fixe | **174** moteurs IA |
-| Catalogue modèles | **9568** modèles |
-| Modèles locaux dans ce catalogue daté | **44** / 167 |
+| Catalogue modèles | **31133** modèles |
+| Modèles locaux configurés (`enabled: true`) | **26** / 103 catalogués |
 | Stateless | Qdrant + audit AI Act + multi-tenant |
-| SaaS opaque | Déployable Swarm/K8s — runtime mesuré **v6.14.49** le 8 décembre 2026 |
+| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.49** · code **v6.14.50** |
 
 Documentation : [README racine](../../../README.md) ·
 [Product Identity](../../../specification/03-Project-State/Product-Identity-AISIA.md)
@@ -101,25 +101,25 @@ resource "aisia_organization" "acme" {
 
 ## Versioning
 
-Provider **couplé à AISIA**. Mesure du 8 décembre 2026 : runtime public **v6.14.49**, registry public **v6.14.49**. Cette génération de README citait un monorepo **v6.14.49**.
+Provider **couplé à AISIA** : version monorepo **v6.14.50** (fichier `VERSION`, worktree candidat non tagué) · PROD LIVE documentaire **v6.14.49**.
 
 <!-- TF-REGISTRY-STATUS -->
 ## Statut publication registry (honnête)
 
-> Mesuré le 8 décembre 2026 sur l'API registry.terraform.io : provider et modules publics **6.14.49**. Le même jour, `/health` répond **6.14.49**.
+> Mesuré à la régénération docs · **version code TF** **v6.14.50** (`VERSION` modules + provider) · PROD LIVE documentaire **v6.14.49**.
 
 | Artefact | Repo | Public registry.terraform.io |
 |----------|------|------------------------------|
-| Provider `aisia-foundation/aisia` | `6.14.49` | **6.14.49** |
-| Module `terraform-aisia-cluster` (`cluster/aisia`) | `6.14.49` | **6.14.49** |
-| Module `terraform-aisia-swarm` (`swarm/aisia`) | `6.14.49` | **6.14.49** |
-| Module `terraform-aws-aisia` (`aisia/aws`) | `6.14.49` | **6.14.49** |
-| Module `terraform-azure-aisia` (`aisia/azure`) | `6.14.49` | **6.14.49** |
-| Module `terraform-google-aisia` (`aisia/google`) | `6.14.49` | **6.14.49** |
-| Module `terraform-ovh-aisia` (`aisia/ovh`) | `6.14.49` | **6.14.49** |
-| Module `terraform-scaleway-aisia` (`aisia/scaleway`) | `6.14.49` | **6.14.49** |
+| Provider `aisia-foundation/aisia` | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-aisia-cluster` (`cluster/aisia`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-aisia-swarm` (`swarm/aisia`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-aws-aisia` (`aisia/aws`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-azure-aisia` (`aisia/azure`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-google-aisia` (`aisia/google`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-ovh-aisia` (`aisia/ovh`) | `6.14.50` | **6.14.49** ❌ écart |
+| Module `terraform-scaleway-aisia` (`aisia/scaleway`) | `6.14.50` | **6.14.49** ❌ écart |
 
-HCP privé (`app.terraform.io/AISIA`) : modules + provider publiés via `scripts/ops/publish_terraform.sh --apply` (mesuré hors ce tableau). Google public est présent en 6.14.49 (API lue le 8 décembre 2026). Cette ligne ne dit pas que le produit est complet.
+HCP privé (`app.terraform.io/AISIA`) : modules + provider publiés via `scripts/ops/publish_terraform.sh --apply` (mesuré hors ce tableau). Le module Google public se vérifie sur l'API registry avant d'écrire une couverture. Une version publiée ne dit pas que le produit est complet.
 
 **Niveau de preuve** : seuls `terraform validate` et `terraform plan` sont visés par la preuve ; **aucun `apply` réel** n'a été exécuté sur un cloud (un `apply` sur AWS, Azure et Google est décidé depuis le 2026-11-30 et attend les comptes et le plafond de dépense du fondateur). Preuve reproductible : `scripts/ops/terraform_plan_proof.py --execute` (rapport daté par exemple de module ; un `plan` non rejoué ou qui exige des identifiants reste NON TESTÉ ou ÉCHOUÉ, jamais présenté comme réussi).
 

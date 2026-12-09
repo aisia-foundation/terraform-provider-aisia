@@ -2,6 +2,12 @@
 
 Versioning **couplé à AISIA** (la version du provider = la version d'AISIA).
 
+## [6.14.50] — 2026-12-08
+
+### Alignement de version
+
+Version couplée à AISIA 6.14.50, écrite par `aisia.py bump`. Aucune note rédigée à la main pour cette version : les sources générées suivent l'OpenAPI (gate `terraform-provider-sync`) ; le détail est dans `git log` de `ai-aisia-lab/infra/terraform-provider-aisia/`.
+
 ## [6.14.49] — 2026-12-03
 
 ### Alignement de version
@@ -366,7 +372,7 @@ Ce fichier garde son rôle d'origine. S'il décrit une campagne, un changelog ou
 
 ```mermaid
 flowchart LR
-  doc["Changelog — terraform-provider-aisia"] --> live["Runtime 6.14.1 PARTIAL"]
+  doc["Changelog — terraform-provider-aisia"] --> live["Runtime : voir LIVE_STATUS.json"]
   live --> ceremony["Cérémonie non close"]
-  ceremony --> last["Dernière all-green v6.13.10"]
+  ceremony --> last["Dernier all-green : voir LIVE_STATUS.json"]
 ```

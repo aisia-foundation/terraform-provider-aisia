@@ -494,6 +494,9 @@ var generatedDataSources = []func() datasource.DataSource{
 		return &catalogDataSource{name: "admin_linkedin_status", path: "/admin/linkedin/status", listKey: "admin_linkedin_status", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/linkedin/status`."}
 	},
 	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_local_runtime_cloud_tier", path: "/admin/local-runtime/cloud-tier", listKey: "admin_local_runtime_cloud_tier", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/local-runtime/cloud-tier`."}
+	},
+	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_logs", path: "/admin/logs", listKey: "admin_logs", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/logs`."}
 	},
 	func() datasource.DataSource {
@@ -594,6 +597,9 @@ var generatedDataSources = []func() datasource.DataSource{
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_ollama_models", path: "/admin/ollama-models", listKey: "admin_ollama_models", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/ollama-models`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_ollama_open_weights", path: "/admin/ollama/open-weights", listKey: "admin_ollama_open_weights", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/ollama/open-weights`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_onboarding", path: "/admin/onboarding", listKey: "admin_onboarding", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/onboarding`."}
@@ -1088,13 +1094,22 @@ var generatedDataSources = []func() datasource.DataSource{
 		return &catalogDataSource{name: "v1_me_feedback", path: "/v1/me/feedback", listKey: "v1_me_feedback", desc: "Endpoint public API v1 — lecture GET de `/v1/me/feedback`."}
 	},
 	func() datasource.DataSource {
+		return &catalogDataSource{name: "v1_me_provider_keys", path: "/v1/me/provider-keys", listKey: "v1_me_provider_keys", desc: "Endpoint public API v1 — lecture GET de `/v1/me/provider-keys`."}
+	},
+	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_me_providers", path: "/v1/me/providers", listKey: "v1_me_providers", desc: "Endpoint public API v1 — lecture GET de `/v1/me/providers`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_me_quotas", path: "/v1/me/quotas", listKey: "v1_me_quotas", desc: "Endpoint public API v1 — lecture GET de `/v1/me/quotas`."}
 	},
 	func() datasource.DataSource {
+		return &catalogDataSource{name: "v1_modalities", path: "/v1/modalities", listKey: "v1_modalities", desc: "Endpoint public API v1 — lecture GET de `/v1/modalities`."}
+	},
+	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_models", path: "/v1/models", listKey: "v1_models", desc: "Endpoint public API v1 — lecture GET de `/v1/models`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "v1_models_registry", path: "/v1/models/registry", listKey: "v1_models_registry", desc: "Endpoint public API v1 — lecture GET de `/v1/models/registry`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_providers_ai_act_compliance", path: "/v1/providers/ai-act-compliance", listKey: "v1_providers_ai_act_compliance", desc: "Endpoint public API v1 — lecture GET de `/v1/providers/ai-act-compliance`."}
