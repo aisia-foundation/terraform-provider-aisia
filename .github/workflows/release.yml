@@ -13,6 +13,11 @@ on:
       tag:
         description: "Tag à publier (vX.Y.Z), déjà présent sur le dépôt"
         required: true
+      skip_publish:
+        description: "Ne pas republier la GitHub Release déjà complète ; produire dist/ puis publier sur HCP"
+        type: boolean
+        required: false
+        default: false
 concurrency:
   group: github-release-${{ inputs.tag || github.ref }}
   cancel-in-progress: false
@@ -46,7 +51,9 @@ jobs:
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
           passphrase: ${{ secrets.PASSPHRASE }}
       - uses: goreleaser/goreleaser-action@e435ccd777264be153ace6237001ef4d979d3a7a # v6
-        with: { version: '~> v2', args: 'release --clean' }
+        with:
+          version: '~> v2'
+          args: ${{ inputs.skip_publish && 'release --clean --skip=publish' || 'release --clean' }}
         env:
           GPG_FINGERPRINT: ${{ steps.gpg.outputs.fingerprint }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
