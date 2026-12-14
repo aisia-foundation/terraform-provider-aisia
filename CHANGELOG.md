@@ -2,6 +2,12 @@
 
 Versioning **couplé à AISIA** (la version du provider = la version d'AISIA).
 
+## [6.14.51] — 2026-12-10
+
+### Alignement de version
+
+Version couplée à AISIA 6.14.51, écrite par `aisia.py bump`. Aucune note rédigée à la main pour cette version : les sources générées suivent l'OpenAPI (gate `terraform-provider-sync`) ; le détail est dans `git log` de `ai-aisia-lab/infra/terraform-provider-aisia/`.
+
 ## [6.14.50] — 2026-12-08
 
 ### Alignement de version

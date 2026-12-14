@@ -4,7 +4,7 @@ page_title: "aisia_admin_connectors_catalog_item Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation PUT exacte /admin/connectors-catalog/{service_id} (resource action Terraform).
-  Endpoint : /admin/connectors-catalog/{service_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/connectors-catalog/{service_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_connectors_catalog_item (Resource)
@@ -13,14 +13,14 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/connec
 
 - **Endpoint** : `/admin/connectors-catalog/{service_id}`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_admin_connectors_catalog_item" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

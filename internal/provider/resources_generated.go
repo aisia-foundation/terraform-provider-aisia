@@ -476,7 +476,7 @@ var generatedResources = []func() resource.Resource{
 		return &actionApiResource{name: "admin_crews_name_run_action", path: "", pathTemplate: "/admin/crews/{name}/run", method: "POST", readPath: "/admin/crews", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/crews/{name}/run` (resource action Terraform).", hasJSONBody: true, bodyRequired: false, allowAdditionalBodyFields: false, bodyFields: []string{"payload"}}
 	},
 	func() resource.Resource {
-		return &actionApiResource{name: "admin_customer_success_lifecycle_events_action", path: "/admin/customer-success/lifecycle-events", pathTemplate: "", method: "POST", readPath: "/admin/customer-success", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/customer-success/lifecycle-events` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: false, bodyFields: []string{"event_type", "evidence_ref", "occurred_at", "org_id", "score"}}
+		return &actionApiResource{name: "admin_customer_success_lifecycle_events_action", path: "/admin/customer-success/lifecycle-events", pathTemplate: "", method: "POST", readPath: "/admin/customer-success/lifecycle-events", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/customer-success/lifecycle-events` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: false, bodyFields: []string{"event_type", "evidence_ref", "occurred_at", "org_id", "score"}}
 	},
 	func() resource.Resource {
 		return &actionApiResource{name: "admin_database_migrations_name_apply_action", path: "", pathTemplate: "/admin/database/migrations/{name}/apply", method: "POST", readPath: "/admin/database/migrations", desc: "Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/database/migrations/{name}/apply` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false}
@@ -1415,7 +1415,7 @@ var generatedResources = []func() resource.Resource{
 		return &actionApiResource{name: "v1_comparer_llms_action", path: "/v1/comparer-llms", pathTemplate: "", method: "POST", readPath: "", desc: "Endpoint public API v1 — mutation POST exacte `/v1/comparer-llms` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: true}
 	},
 	func() resource.Resource {
-		return &actionApiResource{name: "v1_conversations_mutation", path: "/v1/conversations", pathTemplate: "", method: "DELETE", readPath: "/v1/conversations", desc: "Endpoint public API v1 — mutation DELETE exacte `/v1/conversations` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false}
+		return &actionApiResource{name: "v1_conversations_mutation", path: "/v1/conversations", pathTemplate: "", method: "DELETE", readPath: "/v1/conversations", desc: "Endpoint public API v1 — mutation DELETE exacte `/v1/conversations` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false, queryParams: []actionQueryParam{{Name: "expected_count", Required: false}}}
 	},
 	func() resource.Resource {
 		return &actionApiResource{name: "v1_conversations_export_action", path: "/v1/conversations/export", pathTemplate: "", method: "POST", readPath: "/v1/conversations", desc: "Endpoint public API v1 — mutation POST exacte `/v1/conversations/export` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false}
@@ -1427,7 +1427,7 @@ var generatedResources = []func() resource.Resource{
 		return &actionApiResource{name: "v1_debate_debate_id_stop_action", path: "", pathTemplate: "/v1/debate/{debate_id}/stop", method: "POST", readPath: "", desc: "Endpoint public API v1 — mutation POST exacte `/v1/debate/{debate_id}/stop` (resource action Terraform).", hasJSONBody: false, bodyRequired: false, allowAdditionalBodyFields: false}
 	},
 	func() resource.Resource {
-		return &actionApiResource{name: "v1_diagnostic_lead_action", path: "/v1/diagnostic/lead", pathTemplate: "", method: "POST", readPath: "", desc: "Endpoint public API v1 — mutation POST exacte `/v1/diagnostic/lead` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: false, bodyFields: []string{"consent", "email", "org", "score", "tier", "weakest_axis"}}
+		return &actionApiResource{name: "v1_diagnostic_lead_action", path: "/v1/diagnostic/lead", pathTemplate: "", method: "POST", readPath: "", desc: "Endpoint public API v1 — mutation POST exacte `/v1/diagnostic/lead` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: false, bodyFields: []string{"cloud_band", "consent", "email", "org", "score", "tier", "weakest_axis"}}
 	},
 	func() resource.Resource {
 		return &actionApiResource{name: "v1_embeddings_action", path: "/v1/embeddings", pathTemplate: "", method: "POST", readPath: "", desc: "Endpoint public API v1 — mutation POST exacte `/v1/embeddings` (resource action Terraform).", hasJSONBody: true, bodyRequired: true, allowAdditionalBodyFields: true}

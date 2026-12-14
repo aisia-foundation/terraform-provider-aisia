@@ -4,7 +4,7 @@ page_title: "aisia_org_support_tickets Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /org/support/tickets. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /org/support/ticketsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/support/ticketsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_support_tickets (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/org/support/tickets`. Lecture seule (GET
 
 - **Endpoint** : `/org/support/tickets`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

@@ -4,7 +4,7 @@ page_title: "aisia_agents Data Source - aisia"
 subcategory: ""
 description: |-
   Catalogue des agents (identity.yaml). Lecture seule : les agents ne sont pas du config CRUD (définition versionnée + runtime orchestré). Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/agentsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/agentsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_agents (Data Source)
@@ -13,7 +13,7 @@ Catalogue des agents (identity.yaml). Lecture seule : les agents ne sont pas du 
 
 - **Endpoint** : `/admin/agents`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

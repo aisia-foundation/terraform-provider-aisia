@@ -4,7 +4,7 @@ page_title: "aisia_admin_bot_blacklist Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — lecture GET de /admin/bot/blacklist. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/bot/blacklistDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/bot/blacklistDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_bot_blacklist (Data Source)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — lecture GET de `/admin/bot/blackli
 
 - **Endpoint** : `/admin/bot/blacklist`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

@@ -4,7 +4,7 @@ page_title: "aisia_providers Data Source - aisia"
 subcategory: ""
 description: |-
   Catalogue des providers LLM enregistrés (providers.yaml). Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /v1/providersDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/providersDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_providers (Data Source)
@@ -13,7 +13,7 @@ Catalogue des providers LLM enregistrés (providers.yaml). Lecture seule (GET). 
 
 - **Endpoint** : `/v1/providers`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

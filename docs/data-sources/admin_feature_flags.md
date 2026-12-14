@@ -4,7 +4,7 @@ page_title: "aisia_admin_feature_flags Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — lecture GET de /admin/feature-flags. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/feature-flagsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/feature-flagsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_feature_flags (Data Source)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — lecture GET de `/admin/feature-fla
 
 - **Endpoint** : `/admin/feature-flags`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

@@ -4,7 +4,7 @@ page_title: "aisia_admin_connectors_mcp_servers Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/connectors/mcp/servers (resource action Terraform).
-  Endpoint : /admin/connectors/mcp/serversDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/connectors/mcp/serversDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_connectors_mcp_servers (Resource)
@@ -13,14 +13,14 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/conne
 
 - **Endpoint** : `/admin/connectors/mcp/servers`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_admin_connectors_mcp_servers" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

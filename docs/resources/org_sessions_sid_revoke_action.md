@@ -4,7 +4,7 @@ page_title: "aisia_org_sessions_sid_revoke_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/sessions/{sid}/revoke (resource action Terraform).
-  Endpoint : /org/sessions/{sid}/revokeDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/sessions/{sid}/revokeDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_sessions_sid_revoke_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/sessions/{sid}/revoke` (resour
 
 - **Endpoint** : `/org/sessions/{sid}/revoke`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/sessions/{sid}/revoke` (resour
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_sessions_sid_revoke_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

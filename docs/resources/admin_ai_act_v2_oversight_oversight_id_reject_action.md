@@ -4,7 +4,7 @@ page_title: "aisia_admin_ai_act_v2_oversight_oversight_id_reject_action Resource
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/ai-act/v2/oversight/{oversight_id}/reject (resource action Terraform).
-  Endpoint : /admin/ai-act/v2/oversight/{oversight_id}/rejectDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/ai-act/v2/oversight/{oversight_id}/rejectDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_ai_act_v2_oversight_oversight_id_reject_action (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/ai-ac
 
 - **Endpoint** : `/admin/ai-act/v2/oversight/{oversight_id}/reject`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/ai-ac
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_ai_act_v2_oversight_oversight_id_reject_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

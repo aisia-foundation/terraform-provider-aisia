@@ -4,7 +4,7 @@ page_title: "aisia_admin_billing_organizations Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — lecture GET de /admin/billing/organizations. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/billing/organizationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/billing/organizationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_billing_organizations (Data Source)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — lecture GET de `/admin/billing/org
 
 - **Endpoint** : `/admin/billing/organizations`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

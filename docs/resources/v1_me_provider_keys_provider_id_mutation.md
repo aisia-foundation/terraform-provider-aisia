@@ -4,7 +4,7 @@ page_title: "aisia_v1_me_provider_keys_provider_id_mutation Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — mutation DELETE exacte /v1/me/provider-keys/{provider_id} (resource action Terraform).
-  Endpoint : /v1/me/provider-keys/{provider_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/me/provider-keys/{provider_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_me_provider_keys_provider_id_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint public API v1 — mutation DELETE exacte `/v1/me/provider-keys/{provide
 
 - **Endpoint** : `/v1/me/provider-keys/{provider_id}`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint public API v1 — mutation DELETE exacte `/v1/me/provider-keys/{provide
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_v1_me_provider_keys_provider_id_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

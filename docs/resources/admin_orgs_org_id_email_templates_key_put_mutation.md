@@ -4,7 +4,7 @@ page_title: "aisia_admin_orgs_org_id_email_templates_key_put_mutation Resource -
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation PUT exacte /admin/orgs/{org_id}/email-templates/{key} (resource action Terraform).
-  Endpoint : /admin/orgs/{org_id}/email-templates/{key}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/orgs/{org_id}/email-templates/{key}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_orgs_org_id_email_templates_key_put_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/orgs/{
 
 - **Endpoint** : `/admin/orgs/{org_id}/email-templates/{key}`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/orgs/{
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_orgs_org_id_email_templates_key_put_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

@@ -4,7 +4,7 @@ page_title: "aisia_admin_local_runtime_cloud_tier Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — lecture GET de /admin/local-runtime/cloud-tier. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/local-runtime/cloud-tierDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/local-runtime/cloud-tierDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_local_runtime_cloud_tier (Data Source)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — lecture GET de `/admin/local-runti
 
 - **Endpoint** : `/admin/local-runtime/cloud-tier`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

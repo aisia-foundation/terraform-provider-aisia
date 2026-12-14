@@ -4,7 +4,7 @@ page_title: "aisia_admin_sessions_bulk_revoke Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — lecture GET de /admin/sessions/bulk-revoke. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/sessions/bulk-revokeDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/sessions/bulk-revokeDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_sessions_bulk_revoke (Data Source)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — lecture GET de `/admin/sessions/bu
 
 - **Endpoint** : `/admin/sessions/bulk-revoke`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

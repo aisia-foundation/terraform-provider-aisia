@@ -15,7 +15,7 @@ Provider LLM AISIA géré en DB (overlay du `providers.yaml`). `config_json` = d
 ```terraform
 resource "aisia_provider" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

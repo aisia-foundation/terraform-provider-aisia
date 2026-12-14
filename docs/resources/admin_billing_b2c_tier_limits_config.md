@@ -4,7 +4,7 @@ page_title: "aisia_admin_billing_b2c_tier_limits_config Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — configuration singleton (GET+PUT/PATCH sur le même chemin).
-  Endpoint : /admin/billing/b2c-tier-limitsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/billing/b2c-tier-limitsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_billing_b2c_tier_limits_config (Resource)
@@ -13,14 +13,14 @@ Endpoint d'administration (Bearer requis) — configuration singleton (GET+PUT/P
 
 - **Endpoint** : `/admin/billing/b2c-tier-limits`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_admin_billing_b2c_tier_limits_config" "main" {
   body = jsonencode({
-    # configuration singleton — voir https://api.aisia.fr/docs
+    # configuration singleton — voir https://aisia.fr/docs/api
   })
 }
 ```

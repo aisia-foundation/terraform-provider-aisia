@@ -4,7 +4,7 @@ page_title: "aisia_admin_discovery_run_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/discovery/run (resource action Terraform).
-  Endpoint : /admin/discovery/runDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/discovery/runDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_discovery_run_action (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/disco
 
 - **Endpoint** : `/admin/discovery/run`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/disco
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_discovery_run_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

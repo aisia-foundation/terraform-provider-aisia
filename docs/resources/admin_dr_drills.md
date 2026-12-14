@@ -4,7 +4,7 @@ page_title: "aisia_admin_dr_drills Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/dr/drills (resource action Terraform).
-  Endpoint : /admin/dr/drillsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/dr/drillsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_dr_drills (Resource)
@@ -13,14 +13,14 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/dr/dr
 
 - **Endpoint** : `/admin/dr/drills`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_admin_dr_drills" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

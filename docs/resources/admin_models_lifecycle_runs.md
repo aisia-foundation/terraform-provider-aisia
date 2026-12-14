@@ -4,7 +4,7 @@ page_title: "aisia_admin_models_lifecycle_runs Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/models/lifecycle/runs (resource action Terraform).
-  Endpoint : /admin/models/lifecycle/runsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/models/lifecycle/runsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_models_lifecycle_runs (Resource)
@@ -13,14 +13,14 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/model
 
 - **Endpoint** : `/admin/models/lifecycle/runs`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_admin_models_lifecycle_runs" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

@@ -4,7 +4,7 @@ page_title: "aisia_v1_conversations Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — lecture GET de /v1/conversations. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /v1/conversationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/conversationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_conversations (Data Source)
@@ -13,7 +13,7 @@ Endpoint public API v1 — lecture GET de `/v1/conversations`. Lecture seule (GE
 
 - **Endpoint** : `/v1/conversations`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

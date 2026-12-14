@@ -4,7 +4,7 @@ page_title: "aisia_v1_debates Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — lecture GET de /v1/debates. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /v1/debatesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/debatesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_debates (Data Source)
@@ -13,7 +13,7 @@ Endpoint public API v1 — lecture GET de `/v1/debates`. Lecture seule (GET). Ut
 
 - **Endpoint** : `/v1/debates`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

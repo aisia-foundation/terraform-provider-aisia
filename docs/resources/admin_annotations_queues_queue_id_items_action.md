@@ -4,7 +4,7 @@ page_title: "aisia_admin_annotations_queues_queue_id_items_action Resource - ais
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/annotations/queues/{queue_id}/items (resource action Terraform).
-  Endpoint : /admin/annotations/queues/{queue_id}/itemsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/annotations/queues/{queue_id}/itemsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_annotations_queues_queue_id_items_action (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/annot
 
 - **Endpoint** : `/admin/annotations/queues/{queue_id}/items`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/annot
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_annotations_queues_queue_id_items_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

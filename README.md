@@ -5,7 +5,7 @@
   Gate deploy: python3 scripts/release/deploy.py <ver> --mode docs
 -->
 
-> **Prod LIVE PARTIAL** : **v6.14.49** (2026-12-06) · **code cible v6.14.50** 🟡 (worktree candidat non tagué ; images/rolling non faits — LIVE reste v6.14.49) — chiffres : `project_facts.json` · régénéré par `09_publications.py`.
+> **Prod LIVE PARTIAL** : **v6.14.50** (2026-12-12) · **code cible v6.14.51** 🟡 (worktree candidat non tagué ; images/rolling non faits — LIVE reste v6.14.50) — chiffres : `project_facts.json` · régénéré par `09_publications.py`.
 
 # Terraform Provider AISIA
 
@@ -16,6 +16,8 @@ Provider Terraform officiel pour **AISIA** — organisations, clés providers pa
 utilisateurs et clés API en **Infrastructure-as-Code** (`api.aisia.fr`).
 
 ## Cœur d'AISIA (identité produit)
+
+**AISIA** signifie **Artificial Intelligence Smart Integration Architecture**.
 
 AISIA est le **chef d'orchestre IA local-first** en **SaaS, BaaS et PaaS** : une requête entre, le meilleur modèle (local ou cloud) exécute, la réponse sort traçable et gouvernée. Déploiement Terraform sur AWS, Azure, Google Cloud, OVH ou Scaleway — ou instance opérée.
 
@@ -30,7 +32,7 @@ puis cloud si nécessaire — via `BanditRouter`, pas un simple reverse-proxy.
 | Catalogue modèles | **31133** modèles |
 | Modèles locaux configurés (`enabled: true`) | **26** / 103 catalogués |
 | Stateless | Qdrant + audit AI Act + multi-tenant |
-| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.49** · code **v6.14.50** |
+| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.50** · code **v6.14.51** |
 
 Documentation : [README racine](../../../README.md) ·
 [Product Identity](../../../specification/03-Project-State/Product-Identity-AISIA.md)
@@ -101,23 +103,23 @@ resource "aisia_organization" "acme" {
 
 ## Versioning
 
-Provider **couplé à AISIA** : version monorepo **v6.14.50** (fichier `VERSION`, worktree candidat non tagué) · PROD LIVE documentaire **v6.14.49**.
+Provider **couplé à AISIA** : version monorepo **v6.14.51** (fichier `VERSION`, worktree candidat non tagué) · PROD LIVE documentaire **v6.14.50**.
 
 <!-- TF-REGISTRY-STATUS -->
 ## Statut publication registry (honnête)
 
-> Mesuré à la régénération docs · **version code TF** **v6.14.50** (`VERSION` modules + provider) · PROD LIVE documentaire **v6.14.49**.
+> Mesuré à la régénération docs · **version code TF** **v6.14.51** (`VERSION` modules + provider) · PROD LIVE documentaire **v6.14.50**.
 
 | Artefact | Repo | Public registry.terraform.io |
 |----------|------|------------------------------|
-| Provider `aisia-foundation/aisia` | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-aisia-cluster` (`cluster/aisia`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-aisia-swarm` (`swarm/aisia`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-aws-aisia` (`aisia/aws`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-azure-aisia` (`aisia/azure`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-google-aisia` (`aisia/google`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-ovh-aisia` (`aisia/ovh`) | `6.14.50` | **6.14.49** ❌ écart |
-| Module `terraform-scaleway-aisia` (`aisia/scaleway`) | `6.14.50` | **6.14.49** ❌ écart |
+| Provider `aisia-foundation/aisia` | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-aisia-cluster` (`cluster/aisia`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-aisia-swarm` (`swarm/aisia`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-aws-aisia` (`aisia/aws`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-azure-aisia` (`aisia/azure`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-google-aisia` (`aisia/google`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-ovh-aisia` (`aisia/ovh`) | `6.14.51` | **6.14.50** ❌ écart |
+| Module `terraform-scaleway-aisia` (`aisia/scaleway`) | `6.14.51` | **6.14.50** ❌ écart |
 
 HCP privé (`app.terraform.io/AISIA`) : modules + provider publiés via `scripts/ops/publish_terraform.sh --apply` (mesuré hors ce tableau). Le module Google public se vérifie sur l'API registry avant d'écrire une couverture. Une version publiée ne dit pas que le produit est complet.
 

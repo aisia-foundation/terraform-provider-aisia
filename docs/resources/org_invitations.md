@@ -4,7 +4,7 @@ page_title: "aisia_org_invitations Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/invitations (resource action Terraform).
-  Endpoint : /org/invitationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/invitationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_invitations (Resource)
@@ -13,14 +13,14 @@ Endpoint API AISIA — mutation POST exacte `/org/invitations` (resource action 
 
 - **Endpoint** : `/org/invitations`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_org_invitations" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

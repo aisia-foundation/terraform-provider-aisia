@@ -4,7 +4,7 @@ page_title: "aisia_v1_media_image_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — mutation POST exacte /v1/media/image (resource action Terraform).
-  Endpoint : /v1/media/imageDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/media/imageDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_media_image_action (Resource)
@@ -13,7 +13,7 @@ Endpoint public API v1 — mutation POST exacte `/v1/media/image` (resource acti
 
 - **Endpoint** : `/v1/media/image`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint public API v1 — mutation POST exacte `/v1/media/image` (resource acti
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_v1_media_image_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

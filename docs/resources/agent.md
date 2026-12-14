@@ -15,7 +15,7 @@ Agent AISIA orchestré — gère l'état `enabled` via POST /admin/agents/{code}
 ```terraform
 resource "aisia_agent" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

@@ -4,7 +4,7 @@ page_title: "aisia_org_support_tickets_ticket_id_messages_action Resource - aisi
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/support/tickets/{ticket_id}/messages (resource action Terraform).
-  Endpoint : /org/support/tickets/{ticket_id}/messagesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/support/tickets/{ticket_id}/messagesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_support_tickets_ticket_id_messages_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/support/tickets/{ticket_id}/me
 
 - **Endpoint** : `/org/support/tickets/{ticket_id}/messages`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/support/tickets/{ticket_id}/me
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_support_tickets_ticket_id_messages_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

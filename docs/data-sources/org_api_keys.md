@@ -4,7 +4,7 @@ page_title: "aisia_org_api_keys Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /org/api-keys. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /org/api-keysDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/api-keysDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_api_keys (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/org/api-keys`. Lecture seule (GET). Util
 
 - **Endpoint** : `/org/api-keys`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

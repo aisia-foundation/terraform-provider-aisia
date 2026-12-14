@@ -4,7 +4,7 @@ page_title: "aisia_v1_status Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — lecture GET de /v1/status. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /v1/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_status (Data Source)
@@ -13,7 +13,7 @@ Endpoint public API v1 — lecture GET de `/v1/status`. Lecture seule (GET). Uti
 
 - **Endpoint** : `/v1/status`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

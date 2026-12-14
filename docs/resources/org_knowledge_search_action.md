@@ -4,7 +4,7 @@ page_title: "aisia_org_knowledge_search_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/knowledge/search (resource action Terraform).
-  Endpoint : /org/knowledge/searchDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/knowledge/searchDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_knowledge_search_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/knowledge/search` (resource ac
 
 - **Endpoint** : `/org/knowledge/search`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/knowledge/search` (resource ac
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_knowledge_search_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

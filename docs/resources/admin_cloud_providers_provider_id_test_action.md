@@ -4,7 +4,7 @@ page_title: "aisia_admin_cloud_providers_provider_id_test_action Resource - aisi
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/cloud-providers/{provider_id}/test (resource action Terraform).
-  Endpoint : /admin/cloud-providers/{provider_id}/testDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/cloud-providers/{provider_id}/testDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_cloud_providers_provider_id_test_action (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/cloud
 
 - **Endpoint** : `/admin/cloud-providers/{provider_id}/test`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/cloud
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_cloud_providers_provider_id_test_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

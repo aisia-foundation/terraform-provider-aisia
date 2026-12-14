@@ -4,7 +4,7 @@ page_title: "aisia_admin_config_snapshots_item_id_put_mutation Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation PUT exacte /admin/config/snapshots/{item_id} (resource action Terraform).
-  Endpoint : /admin/config/snapshots/{item_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/config/snapshots/{item_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_config_snapshots_item_id_put_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/config
 
 - **Endpoint** : `/admin/config/snapshots/{item_id}`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/config
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_config_snapshots_item_id_put_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

@@ -4,7 +4,7 @@ page_title: "aisia_readyz Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /readyz. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /readyzDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /readyzDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_readyz (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/readyz`. Lecture seule (GET). Utilisez `
 
 - **Endpoint** : `/readyz`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

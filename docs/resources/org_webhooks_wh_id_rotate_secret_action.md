@@ -4,7 +4,7 @@ page_title: "aisia_org_webhooks_wh_id_rotate_secret_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/webhooks/{wh_id}/rotate-secret (resource action Terraform).
-  Endpoint : /org/webhooks/{wh_id}/rotate-secretDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/webhooks/{wh_id}/rotate-secretDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_webhooks_wh_id_rotate_secret_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/webhooks/{wh_id}/rotate-secret
 
 - **Endpoint** : `/org/webhooks/{wh_id}/rotate-secret`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/webhooks/{wh_id}/rotate-secret
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_webhooks_wh_id_rotate_secret_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

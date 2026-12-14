@@ -4,7 +4,7 @@ page_title: "aisia_support_tickets_ticket_id_status_mutation Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation PUT exacte /support/tickets/{ticket_id}/status (resource action Terraform).
-  Endpoint : /support/tickets/{ticket_id}/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /support/tickets/{ticket_id}/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_support_tickets_ticket_id_status_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation PUT exacte `/support/tickets/{ticket_id}/status`
 
 - **Endpoint** : `/support/tickets/{ticket_id}/status`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation PUT exacte `/support/tickets/{ticket_id}/status`
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_support_tickets_ticket_id_status_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

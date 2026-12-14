@@ -4,7 +4,7 @@ page_title: "aisia_v1_videos Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — mutation POST exacte /v1/videos (resource action Terraform).
-  Endpoint : /v1/videosDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/videosDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_videos (Resource)
@@ -13,14 +13,14 @@ Endpoint public API v1 — mutation POST exacte `/v1/videos` (resource action Te
 
 - **Endpoint** : `/v1/videos`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_v1_videos" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

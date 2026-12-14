@@ -4,7 +4,7 @@ page_title: "aisia_org_saml_idp_initiated_config Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — configuration singleton (GET+PUT/PATCH sur le même chemin).
-  Endpoint : /org/saml-idp-initiatedDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/saml-idp-initiatedDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_saml_idp_initiated_config (Resource)
@@ -13,14 +13,14 @@ Endpoint API AISIA — configuration singleton (GET+PUT/PATCH sur le même chemi
 
 - **Endpoint** : `/org/saml-idp-initiated`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_org_saml_idp_initiated_config" "main" {
   body = jsonencode({
-    # configuration singleton — voir https://api.aisia.fr/docs
+    # configuration singleton — voir https://aisia.fr/docs/api
   })
 }
 ```

@@ -4,7 +4,7 @@ page_title: "aisia_org_observability_prompts_seal_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/observability/prompts/seal (resource action Terraform).
-  Endpoint : /org/observability/prompts/sealDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/observability/prompts/sealDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_observability_prompts_seal_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/observability/prompts/seal` (r
 
 - **Endpoint** : `/org/observability/prompts/seal`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/observability/prompts/seal` (r
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_observability_prompts_seal_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

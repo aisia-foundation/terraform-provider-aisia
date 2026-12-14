@@ -5,7 +5,7 @@ description: |-
 ---
 
 <!-- TF-REGISTRY-DOCS:09_publications -->
-> **Prod LIVE PARTIAL** : **v6.14.49** (2026-12-06) · **code cible v6.14.50** (worktree candidat non tagué ; provider public mesuré @ non vérifié — module Google public 🔒 VCS UI) — docs régénérées par `tfplugindocs` + `09_publications.py`.
+> **Prod LIVE PARTIAL** : **v6.14.50** (2026-12-12) · **code cible v6.14.51** (worktree candidat non tagué ; provider public mesuré @ non vérifié — module Google public 🔒 VCS UI) — docs régénérées par `tfplugindocs` + `09_publications.py`.
 
 # Provider AISIA
 
@@ -28,7 +28,7 @@ exécute, la réponse sort traçable et gouvernée.
 | 1 provider fixe | **174** providers déclarés |
 | Catalogue modèles | **31133** modèles cloud catalogués · **103** locaux catalogués · **26** locaux configurés (`enabled: true`) — registre unique `catalog/models_registry.json` du 2026-12-04, disponibilité runtime non mesurée |
 | Stateless | Qdrant + audit AI Act + multi-tenant |
-| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.49** LIVE · code **v6.14.50** |
+| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.50** LIVE PARTIAL · code **v6.14.51** |
 
 ## Authentification
 
@@ -73,7 +73,7 @@ resource "aisia_organization" "acme" {
 | [`aisia_provider_key`](resources/provider_key.md) | Clé provider LLM par org |
 | [`aisia_webhook`](resources/webhook.md) | Webhook sortant HMAC |
 
-> **181+ data sources** — un par endpoint GET catalogue API AISIA.
+> **391 data sources** — dont un par endpoint GET du catalogue API AISIA.
 
 ## Guide d'implémentation
 
@@ -81,7 +81,7 @@ Parcours complet déployer + gérer : [guides/getting-started.md](guides/getting
 
 ## Versionnage
 
-Provider **couplé à AISIA** : `6.14.49` cible la plateforme **v6.14.49**.
+Provider **couplé à AISIA** (version du provider = version d'AISIA) : code **v6.14.51** (worktree candidat non tagué) · plateforme servie **v6.14.50** · provider public mesuré @ non vérifié.
 Utiliser `version = "~> 6.14"` dans `required_providers`.
 
 ## Example Usage

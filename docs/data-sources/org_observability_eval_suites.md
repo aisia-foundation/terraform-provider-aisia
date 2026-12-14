@@ -4,7 +4,7 @@ page_title: "aisia_org_observability_eval_suites Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /org/observability/eval/suites. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /org/observability/eval/suitesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/observability/eval/suitesDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_observability_eval_suites (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/org/observability/eval/suites`. Lecture 
 
 - **Endpoint** : `/org/observability/eval/suites`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

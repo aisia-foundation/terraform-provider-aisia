@@ -4,7 +4,7 @@ page_title: "aisia_org_seo_networks_google_business_locations Data Source - aisi
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /org/seo/networks/google_business/locations. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /org/seo/networks/google_business/locationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/seo/networks/google_business/locationsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_seo_networks_google_business_locations (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/org/seo/networks/google_business/locatio
 
 - **Endpoint** : `/org/seo/networks/google_business/locations`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

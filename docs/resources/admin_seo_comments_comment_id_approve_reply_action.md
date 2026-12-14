@@ -4,7 +4,7 @@ page_title: "aisia_admin_seo_comments_comment_id_approve_reply_action Resource -
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation POST exacte /admin/seo/comments/{comment_id}/approve-reply (resource action Terraform).
-  Endpoint : /admin/seo/comments/{comment_id}/approve-replyDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/seo/comments/{comment_id}/approve-replyDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_seo_comments_comment_id_approve_reply_action (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/seo/c
 
 - **Endpoint** : `/admin/seo/comments/{comment_id}/approve-reply`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation POST exacte `/admin/seo/c
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_seo_comments_comment_id_approve_reply_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

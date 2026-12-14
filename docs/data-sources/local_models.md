@@ -4,7 +4,7 @@ page_title: "aisia_local_models Data Source - aisia"
 subcategory: ""
 description: |-
   Catalogue des modèles locaux (local_models.yaml). Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /admin/local-modelsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/local-modelsDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_local_models (Data Source)
@@ -13,7 +13,7 @@ Catalogue des modèles locaux (local_models.yaml). Lecture seule (GET). Utilisez
 
 - **Endpoint** : `/admin/local-models`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

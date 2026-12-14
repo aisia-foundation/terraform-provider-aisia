@@ -4,7 +4,7 @@ page_title: "aisia_scim_v2_schemas Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /scim/v2/Schemas. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /scim/v2/SchemasDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /scim/v2/SchemasDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_scim_v2_schemas (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/scim/v2/Schemas`. Lecture seule (GET). U
 
 - **Endpoint** : `/scim/v2/Schemas`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

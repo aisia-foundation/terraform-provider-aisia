@@ -4,7 +4,7 @@ page_title: "aisia_billing_checkout_llm_catalog Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /billing/checkout/llm-catalog. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /billing/checkout/llm-catalogDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /billing/checkout/llm-catalogDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_billing_checkout_llm_catalog (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/billing/checkout/llm-catalog`. Lecture s
 
 - **Endpoint** : `/billing/checkout/llm-catalog`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

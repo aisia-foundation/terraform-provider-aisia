@@ -4,7 +4,7 @@ page_title: "aisia_scim_v2_users_user_id_patch_mutation Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation PATCH exacte /scim/v2/Users/{user_id} (resource action Terraform).
-  Endpoint : /scim/v2/Users/{user_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /scim/v2/Users/{user_id}Documentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_scim_v2_users_user_id_patch_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation PATCH exacte `/scim/v2/Users/{user_id}` (resourc
 
 - **Endpoint** : `/scim/v2/Users/{user_id}`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation PATCH exacte `/scim/v2/Users/{user_id}` (resourc
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_scim_v2_users_user_id_patch_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

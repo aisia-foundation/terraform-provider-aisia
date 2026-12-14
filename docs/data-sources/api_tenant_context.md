@@ -4,7 +4,7 @@ page_title: "aisia_api_tenant_context Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /api/tenant-context. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /api/tenant-contextDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /api/tenant-contextDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_api_tenant_context (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/api/tenant-context`. Lecture seule (GET)
 
 - **Endpoint** : `/api/tenant-context`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 

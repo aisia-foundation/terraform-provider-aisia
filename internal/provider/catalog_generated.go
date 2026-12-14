@@ -323,6 +323,12 @@ var generatedDataSources = []func() datasource.DataSource{
 		return &catalogDataSource{name: "admin_customer_success", path: "/admin/customer-success", listKey: "admin_customer_success", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/customer-success`."}
 	},
 	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_customer_success_lifecycle_events", path: "/admin/customer-success/lifecycle-events", listKey: "admin_customer_success_lifecycle_events", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/customer-success/lifecycle-events`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_dashboard", path: "/admin/dashboard", listKey: "admin_dashboard", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/dashboard`."}
+	},
+	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_database_info", path: "/admin/database/info", listKey: "admin_database_info", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/database/info`."}
 	},
 	func() datasource.DataSource {
@@ -1110,6 +1116,9 @@ var generatedDataSources = []func() datasource.DataSource{
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_models_registry", path: "/v1/models/registry", listKey: "v1_models_registry", desc: "Endpoint public API v1 — lecture GET de `/v1/models/registry`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "v1_orgs", path: "/v1/orgs", listKey: "v1_orgs", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/v1/orgs`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "v1_providers_ai_act_compliance", path: "/v1/providers/ai-act-compliance", listKey: "v1_providers_ai_act_compliance", desc: "Endpoint public API v1 — lecture GET de `/v1/providers/ai-act-compliance`."}

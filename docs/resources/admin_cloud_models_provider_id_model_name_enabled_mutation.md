@@ -4,7 +4,7 @@ page_title: "aisia_admin_cloud_models_provider_id_model_name_enabled_mutation Re
 subcategory: ""
 description: |-
   Endpoint d'administration (Bearer requis) — mutation PUT exacte /admin/cloud-models/{provider_id}/{model_name}/enabled (resource action Terraform).
-  Endpoint : /admin/cloud-models/{provider_id}/{model_name}/enabledDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /admin/cloud-models/{provider_id}/{model_name}/enabledDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_admin_cloud_models_provider_id_model_name_enabled_mutation (Resource)
@@ -13,7 +13,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/cloud-
 
 - **Endpoint** : `/admin/cloud-models/{provider_id}/{model_name}/enabled`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint d'administration (Bearer requis) — mutation PUT exacte `/admin/cloud-
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_admin_cloud_models_provider_id_model_name_enabled_mutation" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

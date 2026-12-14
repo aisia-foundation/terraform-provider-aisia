@@ -4,7 +4,7 @@ page_title: "aisia_org_observability_drift_baselines_baseline_id_accept_action R
 subcategory: ""
 description: |-
   Endpoint API AISIA — mutation POST exacte /org/observability/drift/baselines/{baseline_id}/accept (resource action Terraform).
-  Endpoint : /org/observability/drift/baselines/{baseline_id}/acceptDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /org/observability/drift/baselines/{baseline_id}/acceptDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_org_observability_drift_baselines_baseline_id_accept_action (Resource)
@@ -13,7 +13,7 @@ Endpoint API AISIA — mutation POST exacte `/org/observability/drift/baselines/
 
 - **Endpoint** : `/org/observability/drift/baselines/{baseline_id}/accept`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint API AISIA — mutation POST exacte `/org/observability/drift/baselines/
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_org_observability_drift_baselines_baseline_id_accept_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

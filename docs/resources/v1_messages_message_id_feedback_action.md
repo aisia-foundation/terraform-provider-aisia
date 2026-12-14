@@ -4,7 +4,7 @@ page_title: "aisia_v1_messages_message_id_feedback_action Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint public API v1 — mutation POST exacte /v1/messages/{message_id}/feedback (resource action Terraform).
-  Endpoint : /v1/messages/{message_id}/feedbackDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /v1/messages/{message_id}/feedbackDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_v1_messages_message_id_feedback_action (Resource)
@@ -13,7 +13,7 @@ Endpoint public API v1 — mutation POST exacte `/v1/messages/{message_id}/feedb
 
 - **Endpoint** : `/v1/messages/{message_id}/feedback`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
@@ -21,7 +21,7 @@ Endpoint public API v1 — mutation POST exacte `/v1/messages/{message_id}/feedb
 # Mutation admin — adapter le corps JSON au schéma OpenAPI
 resource "aisia_v1_messages_message_id_feedback_action" "run" {
   body = jsonencode({
-    # champs requis : voir https://api.aisia.fr/docs
+    # champs requis : voir https://aisia.fr/docs/api
   })
 }
 

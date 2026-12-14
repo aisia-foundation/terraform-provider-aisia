@@ -4,7 +4,7 @@ page_title: "aisia_scim_v2_users Resource - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — entité CRUD (create/read/update/delete via API).
-  Endpoint : /scim/v2/UsersDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /scim/v2/UsersDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_scim_v2_users (Resource)
@@ -13,14 +13,14 @@ Endpoint API AISIA — entité CRUD (create/read/update/delete via API).
 
 - **Endpoint** : `/scim/v2/Users`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
 ```terraform
 resource "aisia_scim_v2_users" "example" {
   body = jsonencode({
-    # payload create/update — voir schéma OpenAPI : https://api.aisia.fr/docs
+    # payload create/update — voir schéma OpenAPI : https://aisia.fr/docs/api
   })
 }
 

@@ -4,7 +4,7 @@ page_title: "aisia_billing_checkout_status Data Source - aisia"
 subcategory: ""
 description: |-
   Endpoint API AISIA — lecture GET de /billing/checkout/status. Lecture seule (GET). Utilisez jsondecode(...json) pour exploiter les détails.
-  Endpoint : /billing/checkout/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API OpenAPI : api.aisia.fr/docs https://api.aisia.fr/docs
+  Endpoint : /billing/checkout/statusDocumentation produit : aisia.fr/docs https://aisia.fr/docsRéférence API : aisia.fr/docs/api https://aisia.fr/docs/api
 ---
 
 # aisia_billing_checkout_status (Data Source)
@@ -13,7 +13,7 @@ Endpoint API AISIA — lecture GET de `/billing/checkout/status`. Lecture seule 
 
 - **Endpoint** : `/billing/checkout/status`
 - **Documentation produit** : [aisia.fr/docs](https://aisia.fr/docs)
-- **Référence API OpenAPI** : [api.aisia.fr/docs](https://api.aisia.fr/docs)
+- **Référence API** : [aisia.fr/docs/api](https://aisia.fr/docs/api)
 
 ## Example Usage
 
