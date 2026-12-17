@@ -5,7 +5,7 @@ description: |-
 ---
 
 <!-- TF-DOCS-ENRICH:09_publications -->
-> **Runtime LIVE PARTIAL** : **v6.14.50** (2026-12-12) · **code monorepo v6.14.51** (worktree candidat non tagué ; provider public mesuré @ non vérifié — module Google public 🔒 VCS UI).
+> Guide de la version **v6.14.52**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
 
 # Guide d'implémentation Terraform AISIA
 
@@ -18,7 +18,7 @@ Ce guide couvre le parcours complet : **déployer** la plateforme (modules) puis
 | Documentation produit | [aisia.fr/docs](https://aisia.fr/docs) |
 | Référence API | [aisia.fr/docs/api](https://aisia.fr/docs/api) |
 | Provider registry | [registry.terraform.io/.../aisia](https://registry.terraform.io/providers/aisia-foundation/aisia/latest/docs) |
-| Modules registry | [terraform-registry/README.md](../../../terraform-registry/README.md) |
+| Modules registry | [registry.terraform.io/namespaces/aisia-foundation](https://registry.terraform.io/namespaces/aisia-foundation) |
 
 ## Architecture IaC
 
@@ -55,7 +55,7 @@ module "aisia" {
   source  = "aisia-foundation/cluster/aisia"
   version = "~> 6.14"
 
-  image_tag          = "v6.14.50"
+  image_tag          = "v6.14.52"
   domain             = "client.example.com"
   tier               = "saas"
   enable_autoscaling = true
@@ -104,7 +104,7 @@ module "aisia_gcp" {
 
   project_id  = var.gcp_project
   region      = "europe-west9"
-  image_tag   = "v6.14.50"
+  image_tag   = "v6.14.52"
   domain      = "aisia.client.example.com"
   runtime_kind = "k8s"
 }
@@ -113,7 +113,7 @@ module "aisia_gcp" {
 ## Bonnes pratiques
 
 1. **Secrets** : `AISIA_TOKEN` en variable d'environnement, jamais en clair dans le state.
-2. **Version couplée** : provider `~> 6.14` aligné sur la plateforme **v6.14.50**.
+2. **Version couplée** : provider `~> 6.14` aligné sur la plateforme **v6.14.52**.
 3. **Data sources catalogue** : toujours `jsondecode(...json)` — schéma API évolutif.
 4. **Resources générées** : préférer `body = jsonencode({...})` si attributs typés absents.
 

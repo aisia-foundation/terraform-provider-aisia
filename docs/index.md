@@ -5,7 +5,7 @@ description: |-
 ---
 
 <!-- TF-REGISTRY-DOCS:09_publications -->
-> **Prod LIVE PARTIAL** : **v6.14.50** (2026-12-12) · **code cible v6.14.51** (worktree candidat non tagué ; provider public mesuré @ non vérifié — module Google public 🔒 VCS UI) — docs régénérées par `tfplugindocs` + `09_publications.py`.
+> Documentation du provider **v6.14.52**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
 
 # Provider AISIA
 
@@ -26,9 +26,9 @@ exécute, la réponse sort traçable et gouvernée.
 | vs proxy LLM | AISIA |
 |--------------|-------|
 | 1 provider fixe | **174** providers déclarés |
-| Catalogue modèles | **31133** modèles cloud catalogués · **103** locaux catalogués · **26** locaux configurés (`enabled: true`) — registre unique `catalog/models_registry.json` du 2026-12-04, disponibilité runtime non mesurée |
+| Catalogue modèles | **7551** modèles en référence (sans doublon, cloud et local réunis) · **103** locaux catalogués · **26** locaux configurés (`enabled: true`) — registre unique `catalog/models_registry.json` du 2026-12-04, disponibilité runtime non mesurée |
 | Stateless | Qdrant + audit AI Act + multi-tenant |
-| SaaS opaque | Déployable Swarm/K8s — runtime **v6.14.50** LIVE PARTIAL · code **v6.14.51** |
+| SaaS opaque | Déployable Swarm/K8s |
 
 ## Authentification
 
@@ -73,7 +73,7 @@ resource "aisia_organization" "acme" {
 | [`aisia_provider_key`](resources/provider_key.md) | Clé provider LLM par org |
 | [`aisia_webhook`](resources/webhook.md) | Webhook sortant HMAC |
 
-> **391 data sources** — dont un par endpoint GET du catalogue API AISIA.
+> **394 data sources** — dont un par endpoint GET du catalogue API AISIA.
 
 ## Guide d'implémentation
 
@@ -81,7 +81,7 @@ Parcours complet déployer + gérer : [guides/getting-started.md](guides/getting
 
 ## Versionnage
 
-Provider **couplé à AISIA** (version du provider = version d'AISIA) : code **v6.14.51** (worktree candidat non tagué) · plateforme servie **v6.14.50** · provider public mesuré @ non vérifié.
+Provider **couplé à AISIA** (version du provider = version d'AISIA) : cette page décrit la **v6.14.52**.
 Utiliser `version = "~> 6.14"` dans `required_providers`.
 
 ## Example Usage

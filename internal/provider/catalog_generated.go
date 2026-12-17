@@ -746,13 +746,22 @@ var generatedDataSources = []func() datasource.DataSource{
 		return &catalogDataSource{name: "admin_seo_comments", path: "/admin/seo/comments", listKey: "admin_seo_comments", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/comments`."}
 	},
 	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_seo_diffusion_mission", path: "/admin/seo/diffusion-mission", listKey: "admin_seo_diffusion_mission", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/diffusion-mission`."}
+	},
+	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_seo_feeds", path: "/admin/seo/feeds", listKey: "admin_seo_feeds", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/feeds`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_seo_follow_cycle", path: "/admin/seo/follow-cycle", listKey: "admin_seo_follow_cycle", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/follow-cycle`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_seo_indexation_status", path: "/admin/seo/indexation-status", listKey: "admin_seo_indexation_status", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/indexation-status`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_seo_linkedin_company_status", path: "/admin/seo/linkedin/company-status", listKey: "admin_seo_linkedin_company_status", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/linkedin/company-status`."}
+	},
+	func() datasource.DataSource {
+		return &catalogDataSource{name: "admin_seo_owned_accounts", path: "/admin/seo/owned-accounts", listKey: "admin_seo_owned_accounts", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/owned-accounts`."}
 	},
 	func() datasource.DataSource {
 		return &catalogDataSource{name: "admin_seo_posts", path: "/admin/seo/posts", listKey: "admin_seo_posts", desc: "Endpoint d'administration (Bearer requis) — lecture GET de `/admin/seo/posts`."}
