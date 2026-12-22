@@ -5,7 +5,7 @@ description: |-
 ---
 
 <!-- TF-REGISTRY-DOCS:09_publications -->
-> Documentation du provider **v6.14.52**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
+> Documentation du provider **v6.14.53**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
 
 # Provider AISIA
 
@@ -81,7 +81,7 @@ Parcours complet déployer + gérer : [guides/getting-started.md](guides/getting
 
 ## Versionnage
 
-Provider **couplé à AISIA** (version du provider = version d'AISIA) : cette page décrit la **v6.14.52**.
+Provider **couplé à AISIA** (version du provider = version d'AISIA) : cette page décrit la **v6.14.53**.
 Utiliser `version = "~> 6.14"` dans `required_providers`.
 
 ## Example Usage
