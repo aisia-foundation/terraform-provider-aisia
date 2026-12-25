@@ -5,7 +5,7 @@ description: |-
 ---
 
 <!-- TF-DOCS-ENRICH:09_publications -->
-> Guide de la version **v6.14.53**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
+> Guide de la version **v6.14.54**. Provider et modules sont publiés sur le [registre public](https://registry.terraform.io/namespaces/aisia-foundation), Google Cloud compris.
 
 # Guide d'implémentation Terraform AISIA
 
@@ -55,7 +55,7 @@ module "aisia" {
   source  = "aisia-foundation/cluster/aisia"
   version = "~> 6.14"
 
-  image_tag          = "v6.14.53"
+  image_tag          = "v6.14.54"
   domain             = "client.example.com"
   tier               = "saas"
   enable_autoscaling = true
@@ -104,7 +104,7 @@ module "aisia_gcp" {
 
   project_id  = var.gcp_project
   region      = "europe-west9"
-  image_tag   = "v6.14.53"
+  image_tag   = "v6.14.54"
   domain      = "aisia.client.example.com"
   runtime_kind = "k8s"
 }
@@ -113,7 +113,7 @@ module "aisia_gcp" {
 ## Bonnes pratiques
 
 1. **Secrets** : `AISIA_TOKEN` en variable d'environnement, jamais en clair dans le state.
-2. **Version couplée** : provider `~> 6.14` aligné sur la plateforme **v6.14.53**.
+2. **Version couplée** : provider `~> 6.14` aligné sur la plateforme **v6.14.54**.
 3. **Data sources catalogue** : toujours `jsondecode(...json)` — schéma API évolutif.
 4. **Resources générées** : préférer `body = jsonencode({...})` si attributs typés absents.
 

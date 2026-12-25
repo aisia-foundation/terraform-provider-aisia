@@ -28,11 +28,15 @@ jobs:
     # 6.14.18 et 6.14.19. Le runner X64 prévu le 2026-10-23 n'a jamais
     # été installé : depuis, chaque release du provider était sautée (fondateur,
     # 2026-10-26 : revenir à ce runner ARM64). goreleaser compile toutes les cibles.
+    # 2026-12-23 — actions passées en Node 24 (checkout 7.0.1, setup-go 7.1.0,
+    # import-gpg 7.1.0, goreleaser-action 7.3.0, PR Dependabot #13 #17 #18 #21) :
+    # exige un runner Actions >= v2.327.1. L'ancien runner ARM64 dédié n'est plus
+    # installé (constat du 2026-12-23) ; chemin de secours NON TESTÉ de bout en bout.
     runs-on: [self-hosted, Linux, ARM64, aisia-release]
     timeout-minutes: 30
     defaults: { run: { working-directory: . } }
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || github.ref }}
